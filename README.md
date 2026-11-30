@@ -1,1 +1,1 @@
-# algaz-prvacy
+# algaz-privacy
